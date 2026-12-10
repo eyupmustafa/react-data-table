@@ -1,0 +1,3 @@
+import type { DataTableProps } from '../types';
+export declare function DataTable<T extends Record<string, any> = Record<string, any>>({ data, columns: rawColumns, isLoading, onRowClick, onRowDoubleClick, selectedRowId, rowKey, tableId, enableColumnReorder, enableColumnResizing, enableGrouping, enableColumnVisibility, enableKeyboardShortcuts, enableSearch, enablePagination, enableExport, exportFileName, groupingZoneText, onGroupChange, onVisibilityChange, onRowEdit, onRowDelete, onNew, newButtonLabel, toolbarExtra, pagination, defaultPageSize, pageSizeOptions, locale, labels: customLabels, emptyMessage, className, maxHeight, }: DataTableProps<T>): import("react/jsx-runtime").JSX.Element;
+//# sourceMappingURL=DataTable.d.ts.map
